@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get in touch | Broersma Labs</title>
+<meta name="description" content="Independent software tools for teachers and school technology teams, built in Indiana by educator Dan Broersma.">
+<link rel="icon" href="avatar.svg"><link rel="preload" href="type.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="./" class="brand"><img src="logo.svg" alt="Broersma Labs"></a>
+<nav aria-label="Main"><a href="./#projects">Projects</a><a href="./#about">About</a><a class="button" href="contact.html">Get in touch</a></nav></div></header>
+<main id="main"><section class="wrap contact">
+<div class="label"><i></i> Contact</div><h1>Get in touch.</h1>
+<p>Have a classroom problem you wish software could solve? Tell me what you’re trying to do and where you get stuck.</p>
+<a class="address" href="mailto:broersmalabs@gmail.com">broersmalabs@gmail.com</a>
+<div class="actions"><a href="mailto:broersmalabs@gmail.com" class="button">Open email app</a><button class="more" hidden>Copy address</button></div>
+<div role="status"></div><p class="note">Please leave student names, grades and other private information out of your message.</p></section>
+<script>
+const copy=document.querySelector('button'), email=document.querySelector('.address')
+copy.hidden=false
+copy.onclick=async()=>{
+ const status=document.querySelector('[role=status]')
+ try{await navigator.clipboard.writeText(email.textContent);status.textContent='Email address copied.'}
+ catch{window.getSelection().selectAllChildren(email);status.textContent='Address selected. Use your device’s Copy command.'}
+}
+</script></main>
+<footer><div class="wrap bar"><a class="brand" href="./"><img src="logo-dark.svg" alt="Broersma Labs"></a><div><a href="https://github.com/BroersmaLabs">GitHub</a><a href="contact.html">Contact</a></div></div></footer>
+</body></html>
