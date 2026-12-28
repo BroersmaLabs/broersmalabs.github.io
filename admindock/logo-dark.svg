@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 80" width="576" height="80" fill-rule="evenodd"><title>Broersma Labs — Code Spark</title><g transform="translate(8 -10)"><path d="M29 28 7 50 29 72M71 28 93 50 71 72" fill="none" stroke="#FFFCF7" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/><path fill="#00B89C" d="M49 33Q50 30 51 33Q54 46 67 49Q70 50 67 51Q54 54 51 67Q50 70 49 67Q46 54 33 51Q30 50 33 49Q46 46 49 33Z"/><g fill="#FFFCF7" transform="translate(5 0)"><path transform="translate(112 27)" d="M0 0H19C35 0 39 14 30 21C42 27 37 44 20 44H0ZM12 10V17H19Q26 13 19 10ZM12 26V34H20Q28 30 20 26Z"/>
+<path transform="translate(151 27)" d="M0 11H11V16Q14 9 21 10V22Q12 21 12 29V44H0Z"/>
+<path transform="translate(175 27)" d="M0 27.5a17.5 17.5 0 1 0 35 0a17.5 17.5 0 1 0-35 0M11 27.5a6.5 7 0 1 0 13 0a6.5 7 0 1 0-13 0"/>
+<path transform="translate(213 27)" d="M11 31H34C37 3 0 3 0 28C0 47 24 50 33 38L25 33Q15 40 11 31M11 24Q17 13 23 24Z"/>
+<path transform="translate(250 27)" d="M0 11H11V16Q14 9 21 10V22Q12 21 12 29V44H0Z"/>
+<path transform="translate(274 27)" d="M29 14L24 22C15 16 8 20 16 22C40 27 31 55 0 41L5 33C14 39 24 35 14 33C-9 28 1 1 29 14Z"/>
+<path transform="translate(306 27)" d="M0 11H11V15Q20 5 29 15C37 6 51 9 51 23V44H40V25C40 19 31 19 31 25V44H20V25C20 19 11 19 11 25V44H0Z"/>
+<path transform="translate(361 27)" d="M24 14V11H35V44H24V41C-8 62-8-7 24 14ZM11 27.5a6.5 7 0 1 0 13 0a6.5 7 0 1 0-13 0"/>
+<path transform="translate(412 27)" d="M0 0H12V33H31V44H0Z"/>
+<path transform="translate(445 27)" d="M24 14V11H35V44H24V41C-8 62-8-7 24 14ZM11 27.5a6.5 7 0 1 0 13 0a6.5 7 0 1 0-13 0"/>
+<path transform="translate(519 27) scale(-1 1)" d="M24 14V-2V-2H35V44H24V41C-8 62-8-7 24 14ZM11 27.5a6.5 7 0 1 0 13 0a6.5 7 0 1 0-13 0"/>
+<path transform="translate(523 27)" d="M29 14L24 22C15 16 8 20 16 22C40 27 31 55 0 41L5 33C14 39 24 35 14 33C-9 28 1 1 29 14Z"/>
+</g></g></svg>

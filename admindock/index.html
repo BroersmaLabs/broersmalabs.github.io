@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdminDock | Broersma Labs</title>
+<meta name="description" content="AdminDock helps school technology staff look up Chromebooks and accounts in Google Workspace.">
+<link rel="icon" href="avatar.svg"><link rel="preload" href="type.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="./index.html" class="brand"><img src="logo.svg" alt="Broersma Labs"></a>
+<nav aria-label="Main"><a href="./index.html">AdminDock</a><a class="button" href="privacy.html">Privacy</a></nav></div></header>
+<main class="wrap guide product" id="main">
+<div class="intro"><div>
+<div class="label"><i></i> AdminDock · In testing</div><h1>Find the Chromebook. Help the student.</h1>
+<p>AdminDock helps school technology staff look up Chromebooks and accounts in Google Workspace, then handle common account tasks from the same screen.</p>
+<div class="actions"><a class="button" href="mailto:hello@broersmalabs.com?subject=AdminDock">Ask about AdminDock</a><a class="more" href="privacy.html">Read the privacy policy</a></div></div>
+<figure><img src="screenshot.png" width="560" height="590" alt="An AdminDock Chromebook card showing the model, serial number, Asset ID and last user"><figcaption>Shown with fictional information</figcaption></figure></div>
+<h2>How searches work</h2>
+<p><strong>Basic</strong> opens your search in the Google Admin console. <strong>Demo</strong> lets you practice with fictional records. To see your school’s records inside AdminDock, connect to <strong>Live devices</strong> or <strong>Live people</strong>.</p>
+<h2>What you can do in Live</h2>
+<ul>
+<li><strong>Look up a Chromebook.</strong> Scan or type a serial number to see its model, Asset ID, organizational unit, last policy sync and recent users.</li>
+<li><strong>Look up a person.</strong> Search by school email or name, then open the right account.</li>
+<li><strong>Find related records.</strong> Open a recent user’s account from a Chromebook, or find Chromebooks linked to a person. An Asset ID suggests a possible assignment. Recent use alone does not prove one.</li>
+<li><strong>Reset a password.</strong> For a non-administrator account, set a temporary password and choose whether the person must change it at the next sign-in.</li>
+<li><strong>Move an account.</strong> For a non-administrator account, choose a new organizational unit, review the change and confirm.</li>
+</ul>
+<h2>Who it is for</h2>
+<p>AdminDock is for school staff who already have administrator access to their school’s Google Workspace. Students do not use it. It cannot give anyone more access than their Google administrator role allows.</p>
+<h2>Why it asks for Google permissions</h2>
+<p>By default, connecting gives both Live tabs read-only access. Uncheck “Connect both live tabs” to use just one. Each password reset or account move requests separate permission.</p>
+<table><thead><tr><th>Google permission</th><th>Why AdminDock needs it</th></tr></thead><tbody>
+<tr><th scope="row">Your email address</th><td>Confirms that you signed in with the administrator account you entered.</td></tr>
+<tr><th scope="row">View Chromebook information</th><td>Finds devices by serial number, Asset ID or recent user.</td></tr>
+<tr><th scope="row">View user information</th><td>Finds people by email or name and shows their account details.</td></tr>
+<tr><th scope="row">Manage users</th><td>Resets a password or moves an account after you confirm. Google does not offer a narrower permission for these tasks. AdminDock does not create or delete users.</td></tr>
+<tr><th scope="row">View organizational units</th><td>Lists the units you can choose from when moving an account.</td></tr>
+</tbody></table>
+<h2>Where the information goes</h2>
+<p>AdminDock runs in your browser and connects to the same Google Workspace records your school manages in the Google Admin console. Broersma Labs does not receive or store student, staff or Chromebook records from it. The <a href="privacy.html">privacy policy</a> explains what stays in your browser and for how long.</p>
+<h2>Availability</h2>
+<p>AdminDock is still in testing and is not generally available yet. To ask about trying it at your school, email <a href="mailto:hello@broersmalabs.com?subject=AdminDock">hello@broersmalabs.com</a>. Please leave out student names and account details.</p>
+<p class="note">AdminDock is made and supported by Broersma Labs, an independent studio in Indiana. It is not affiliated with, endorsed by or supported by Google. Google Workspace and Chromebook are trademarks of Google LLC.</p>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="./index.html"><img src="logo-dark.svg" alt="Broersma Labs"></a><div><a href="privacy.html">Privacy</a><a href="mailto:hello@broersmalabs.com?subject=AdminDock">Contact</a></div></div></footer>
+</body></html>
